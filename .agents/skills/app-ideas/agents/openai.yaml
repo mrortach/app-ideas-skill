@@ -1,0 +1,4 @@
+interface:
+  display_name: "App Ideas"
+  short_description: "Suggest features for an app or new apps to build."
+  default_prompt: "Help me get started with $app-ideas."
