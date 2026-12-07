@@ -2,6 +2,8 @@
 
 [English](README.md)
 
+![Uygulama Fikirleri, mevcut uygulamalar için yeni özellikler ve sıfırdan uygulama fikirleri önerir.](./App-Ideas-TR.jpg)
+
 App Ideas, ChatGPT, Claude ve Codex için bir beceridir. Mevcut uygulamana özellik önerir veya sıfırdan geliştirebileceğin uygulama fikirleri üretir. Varsayılan olarak üç öneri verir ve yazdığın dilde yanıtlar.
 
 ## İlk deneme

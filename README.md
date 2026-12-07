@@ -2,6 +2,8 @@
 
 [Türkçe](README.tr.md)
 
+![App Ideas suggests new app features and ideas for apps to build.](./App-Ideas-EN.jpg)
+
 App Ideas is a skill for ChatGPT, Claude, and Codex. It suggests features for an existing app or gives you ideas for an app to build from scratch. It offers three suggestions by default and responds in the language you use.
 
 ## Try it
