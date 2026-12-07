@@ -1,22 +1,24 @@
-# Uygulama Fikirleri
+# App Ideas
 
-ChatGPT, Claude ve Codex için bir beceri. Mevcut uygulamana yeni özellikler önerir veya sıfırdan geliştirebileceğin uygulama fikirleri üretir. Her iki kullanımda da varsayılan olarak üç öneri verir.
+[Türkçe](README.tr.md)
 
-## İlk deneme
+App Ideas is a skill for ChatGPT, Claude, and Codex. It suggests features for an existing app or gives you ideas for an app to build from scratch. It offers three suggestions by default and responds in the language you use.
 
-ChatGPT’nin web sürümünde beceriyi ekledikten sonra mesaj kutusuna `@Uygulama` yazıp **Uygulama Fikirleri**’ni seç. **Eklentiler → Beceriler → Uygulama Fikirleri → Sohbette dene** yoluyla da açabilirsin.
+## Try it
 
-Claude’da ilk kurulum için GitHub’da [SKILL.md](.agents/skills/uygulama-fikirleri/SKILL.md) dosyasını aç ve **Download raw file** düğmesiyle indir. Claude’da **Eklentiler → Skills → Ekle → Eklenti yükle** yolunu izleyip indirdiğin dosyayı seç. Kurulumdan sonra **Sohbette dene** düğmesine basabilir veya mesaj kutusuna `/uygulama-fikirleri` yazabilirsin.
+| What you want | What to type after selecting the skill |
+| --- | --- |
+| Features for an existing app | `Notmod` or `Review the quick-note screen in my app and suggest two features for it.` |
+| Ideas for a new app | `From scratch` or `From scratch, suggest offline apps for travelers.` |
 
-| Ne istiyorsun? | Beceri seçiliyken yazabileceğin mesaj | Ne alırsın? |
-| --- | --- | --- |
-| Mevcut uygulamana özellik | `Notmod` veya `Not uygulamamdaki hızlı not ekranına iki özellik öner.` | Uygulamanın özelliklerine uygun eklemeler ve bunları deneyebileceğin ilk sürüm. |
-| Sıfırdan uygulama fikri | `Sıfırdan` veya `Sıfırdan, gezginler için internetsiz çalışan uygulama fikirleri bul.` | Her biri için kimin hangi durumda kullanacağı ve en küçük ilk sürümü anlatılan ayrı uygulama fikirleri. |
+For an existing app, give the skill access to your project, share a screenshot, or describe a screen. If you give it only a name, it can check official sources for a recognizable app or ask what your private app does. With project access, it reviews the relevant files before suggesting changes.
 
-Mevcut uygulama için projeni, bir ekranı veya kısa bir açıklamayı paylaşabilirsin. Yalnızca adını yazdığında tanınan uygulamalar için resmî kaynaklardan yararlanabilir. Özel bir uygulamanın adını tanıyamazsa ne işe yaradığını sorar. Sıfırdan fikir almak için proje veya uygulama adı gerekmez.
+For a new app, you can start with just `From scratch` (or `Sıfırdan` in Turkish). Each idea describes who would use it, when they would open it, and what to build in the first version.
 
-Kendi projenin içinden çağırmak için buradaki `.agents/skills/uygulama-fikirleri` klasörünü projenin aynı konumuna kopyalayabilirsin. Alternatif olarak Codex'e bu klasördeki `SKILL.md` dosyasını ve inceleyeceği projeyi gösterebilirsin.
+## Install and use
 
-## Nasıl çalışır?
+- To use **Claude**, open [SKILL.md](.agents/skills/app-ideas/SKILL.md) on GitHub and choose **Download raw file**. In Claude, open **Plugins → Skills → Add**, select the upload option, and choose the downloaded file. Select **Try in chat** or type `/app-ideas` in a chat.
+- In **ChatGPT**, once the skill is installed, open **Plugins → Skills → App Ideas → Try in chat**. You can also type `@App Ideas` in a chat and select it if it appears.
+- For **Codex**, copy the [.agents/skills/app-ideas](.agents/skills/app-ideas) folder into the same location in your project. In a project session, select `$app-ideas` and enter your request.
 
-Beceri, kullandığın ChatGPT, Claude veya Codex oturumunda çalışır. Ek bir sunucuya veya geliştiriciye ait API anahtarına ihtiyaç duymaz. Kullanım, o oturumun model erişimine ve limitlerine bağlıdır.
+Both modes were tested on Claude Free with the earlier Turkish-named version. The skill runs in your existing assistant session and requires no API key or separate server. Your assistant’s usage limits apply.
